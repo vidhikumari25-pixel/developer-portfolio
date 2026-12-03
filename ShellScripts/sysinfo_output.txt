@@ -1,0 +1,13 @@
+==========================================
+Name: <Vidhi Kumari> | Roll No: <2601730140> | Date: 
+==========================================
+CPU: 12th Gen Intel(R) Core(TM) i5-12450H | Cores: 2
+Memory: Total: 3.3Gi, Used: 1.5Gi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+   4777 ps               200
+   3057 gnome-shell     35.4
+   4273 ptyxis           3.6
+==========================================
+Report generated successfully.
